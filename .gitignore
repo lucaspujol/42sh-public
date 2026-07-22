@@ -1,0 +1,6 @@
+*.o
+*.a
+42sh
+bonus/visualize/42sh_view
+.vscode/
+*.log
